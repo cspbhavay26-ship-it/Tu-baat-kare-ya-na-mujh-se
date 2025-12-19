@@ -1,0 +1,60 @@
+:root {
+    --lavender: #f3e5f5;
+    --soft-pink: #fce4ec;
+    --deep-purple: #7b2cbf;
+    --glass: rgba(255, 255, 255, 0.4);
+}
+
+body, html {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, var(--soft-pink), var(--lavender), #ffffff);
+    overflow: hidden;
+    display: flex; justify-content: center; align-items: center;
+}
+
+.heart-container { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.heart { position: absolute; color: #ff85a1; animation: float 5s linear infinite; }
+
+@keyframes float {
+    0% { transform: translateY(110vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+}
+
+#overlay {
+    position: fixed; inset: 0; background: white;
+    display: flex; justify-content: center; align-items: center; z-index: 100;
+}
+
+.glass-loader {
+    text-align: center; padding: 40px; border-radius: 30px;
+    background: var(--glass); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.7);
+}
+
+#startBtn {
+    background: var(--deep-purple); color: white; border: none;
+    padding: 12px 40px; border-radius: 50px; font-size: 1.1rem;
+    cursor: pointer; box-shadow: 0 5px 15px rgba(123, 44, 191, 0.3);
+}
+
+.hidden { display: none; }
+
+.lyrics {
+    font-size: 1.8rem; color: var(--deep-purple); font-style: italic;
+    text-align: center; margin-bottom: 30px; min-height: 80px;
+    animation: fadeIn 1s ease-in;
+}
+
+.letter-card {
+    background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(15px);
+    padding: 35px; border-radius: 30px; text-align: center;
+    max-width: 400px; box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    opacity: 0; transform: translateY(30px); transition: all 2s ease;
+}
+
+.letter-card.visible { opacity: 1; transform: translateY(0); }
+.highlight-text { font-weight: 500; font-size: 1.2rem; color: #5e17eb; margin: 20px 0; }
+.signature { font-family: 'Dancing Script', cursive; font-size: 2.2rem; color: var(--deep-purple); }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }

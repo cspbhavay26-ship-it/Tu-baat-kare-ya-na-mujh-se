@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, My Love</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="heart-container" id="heartContainer"></div>
+
+    <div id="player" style="position: absolute; top: -9999px;"></div>
+
+    <div id="overlay">
+        <div class="glass-loader">
+            <h1 style="font-family: 'Dancing Script'; color: #7b2cbf;">For my everything...</h1>
+            <p style="margin-bottom: 20px; color: #9d4edd;">Please click to hear my heart.</p>
+            <button id="startBtn">Begin</button>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <div class="content-wrapper">
+            <div id="lyric-line" class="lyrics"></div>
+
+            <div id="letter" class="letter-card">
+                <div class="rose-icon">🌸</div>
+                <h2>Please Forgive Me</h2>
+                <p>I am deeply sorry for anything I did. I never meant to cause this distance between us. The silence is too loud to bear.</p>
+                <p class="highlight-text">What was my mistake, my love? What went wrong?</p>
+                <p>I am waiting for you to come back home to me.</p>
+                <div class="signature">Always yours.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="script.js"></script>
+</body>
+</html>
